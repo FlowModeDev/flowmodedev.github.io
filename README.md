@@ -36,4 +36,4 @@ I build software with a team of AI agents that I designed and run myself. I set 
 
 ## Contact
 
-[balanmihai724@gmail.com](mailto:balanmihai724@gmail.com) · [mesterweb.ro](https://mesterweb.ro) · [codulzilei.ro](https://codulzilei.ro) · [orbitalmission.app](https://orbitalmission.app) · [github.com/FlowModeDev](https://github.com/FlowModeDev)
+[balanmihai724@gmail.com](mailto:balanmihai724@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mihai-balan-dev/) · [mesterweb.ro](https://mesterweb.ro) · [codulzilei.ro](https://codulzilei.ro) · [orbitalmission.app](https://orbitalmission.app) · [github.com/FlowModeDev](https://github.com/FlowModeDev)
